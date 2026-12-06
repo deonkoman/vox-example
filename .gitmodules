@@ -1,0 +1,3 @@
+[submodule "libvox"]
+	path = libvox
+	url = https://github.com/deonkoman/libvox
